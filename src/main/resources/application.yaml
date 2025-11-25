@@ -4,14 +4,15 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5433/booking_db
     username: postgres
-    password: postgres
-    driver-class-name: org.postgresql.Driver;
+    password: ${POSTGRES_PASSWORD}
+    driver-class-name: org.postgresql.Driver
   jpa:
     #Mostrar el SQL generado para verificar que JPA funciona
     show-sql: true
     hibernate:
       #Deshabilita creacion de tablas. Ya fueron creadas con un script SQL
       ddl-auto: none
+      dialect: org.hibernate.dialect.PostgreSQLDialect
     properties:
       hibernate:
         format_sql: true
