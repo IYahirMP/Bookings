@@ -1,0 +1,2 @@
+org.springframework.boot.env.EnvironmentPostProcessor=\
+live.iyahir.www.booking.config.DotEnvLoader
